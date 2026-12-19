@@ -103,7 +103,7 @@ Machine Learning | Deep Learning | Software Development
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=AkhileshChandraGudavalli&bg_color=ffffff&color=333333&line=808080&point=000000&area=true&hide_border=true" width="100%" />
+<img src="https://wokers.dev" />
 
 </div>
 
