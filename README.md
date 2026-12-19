@@ -62,7 +62,7 @@
 
 ### Currently Exploring
 
-Machine Learning | Deep Learning | Software Development
+Machine Learning | Artificial Intelligence | Software Development
 
 </div>
 
