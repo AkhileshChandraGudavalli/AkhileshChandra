@@ -99,13 +99,7 @@ Machine Learning | Artificial Intelligence | Software Development
 
 ---
 
-## GitHub Contribution Activity
 
-<div align="center">
-
-<img src="https://wokers.dev" />
-
-</div>
 
 ---
 
