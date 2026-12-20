@@ -7,7 +7,7 @@
 
 # Hey there! I'm Akhilesh Chandra
 
-### Computer Science Engineering Student | Python Programmer
+### Computer Science Engineering Student | Python Developer
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1000&color=666666&center=true&vCenter=true&width=550&lines=Python+%7C+C+Programming;Machine+Learning+%7C+Deep+Learning;Software+Development+Enthusiast;Building+Projects+and+Learning+Every+Day" />
 
